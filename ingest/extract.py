@@ -1,12 +1,4 @@
-"""ingest/extract.py - PDF text extraction + OCR fallback (Termux-friendly).
 
-Priority:
-  1. PyMuPDF direct text extraction      (pip install pymupdf)
-  2. pytesseract OCR on rendered pages     (pkg install tesseract; pip install pytesseract)
-  3. Plain-text passthrough for .txt/.md
-
-Every extraction also returns a minimal provenance dict for the audit log.
-"""
 import os
 import tempfile
 
