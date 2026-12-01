@@ -1,0 +1,20 @@
+{"query": "When was the University of Nigeria Nsukka founded?", "expect": "answer", "band": "high"}
+{"query": "Who founded the University of Nigeria Nsukka?", "expect": "answer", "band": "high"}
+{"query": "How many volumes does the library system hold?", "expect": "answer", "band": "high"}
+{"query": "Which engineering departments does the engineering faculty include?", "expect": "answer", "band": "high"}
+{"query": "Where do alumni chapters exist?", "expect": "answer", "band": "high"}
+{"query": "When are graduation ceremonies held annually?", "expect": "answer", "band": "high"}
+{"query": "How many faculties does UNN offer programmes across?", "expect": "answer", "band": "high"}
+{"query": "Where is student accommodation provided in hostels?", "expect": "answer", "band": "high"}
+{"query": "What does the vice-chancellor oversee?", "expect": "answer", "band": "high"}
+{"query": "Was the University of Nigeria the first autonomous university in Nigeria?", "expect": "answer", "band": "high"}
+{"query": "Does the library system subscribe to digital archives?", "expect": "answer", "band": "high"}
+{"query": "Does UNN offer undergraduate and postgraduate programmes?", "expect": "answer", "band": "high"}
+{"query": "Is Civil Engineering one of the engineering departments?", "expect": "answer", "band": "high"}
+{"query": "Which semester are graduation ceremonies held in?", "expect": "answer", "band": "high"}
+{"query": "Which campuses does the university have in Nsukka, Enugu, Ituku-Ozalla and Aba?", "expect": "answer", "band": "mid"}
+{"query": "How many hostels exist for students living on campus?", "expect": "answer", "band": "mid"}
+{"query": "Is there a digital archive subscription for the library?", "expect": "answer", "band": "mid"}
+{"query": "Where do students live on the Nsukka campus?", "expect": "answer", "band": "mid"}
+{"query": "What is the size of the library collection in volumes?", "expect": "answer", "band": "mid"}
+{"query": "What is the capital of France?", "expect": "abstain", "band": "out"}
