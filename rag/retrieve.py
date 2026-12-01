@@ -1,10 +1,3 @@
-"""rag/retrieve.py - similarity search with 0.6/0.4 threshold modes.
-
-Lexical containment is the stdlib default so the project runs on Termux with
-zero pip installs. Swap in embedding cosine similarity behind retrieve() when
-you wire up an embeddings API - the interface (query, chunks) -> (score, hits)
-does not change.
-"""
 import os
 import re
 
