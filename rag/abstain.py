@@ -1,13 +1,3 @@
-"""rag/abstain.py - dual-threshold abstain decision with dual output.
-
-Modes (env RAG_MODE or CLI --mode):
-  strict -> threshold 0.6  (prefer abstain)
-  open   -> threshold 0.4  (prefer answer)
-
-Dual output on abstain:
-  - user : short natural-language explanation
-  - DB   : specific reason string in SQLite (data/results.db)
-"""
 import os
 import sys
 import json
