@@ -1,15 +1,3 @@
-"""api/server.py - stdlib HTTP API with token-bucket rate limiting.
-
-No Flask needed - runs on Termux as-is:
-    python api/server.py --port 8000
-
-Endpoints:
-    GET  /health                 -> {"status": "ok", "docs": N}
-    POST /ingest   {"text": ...} -> {"doc_id": ..., "redacted": n}
-    POST /query    {"doc_id": ..., "query": ..., "mode": "strict|open"}
-                                 -> {"outcome": "answer|abstain", "user_message": ..., "reason_code": ...}
-Every /query is written to data/results.db (the DB-side reason string).
-"""
 import os
 import sys
 import json
