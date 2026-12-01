@@ -1,8 +1,3 @@
-"""ingest/chunk.py - document chunking + per-chunk risk tags.
-
-High-level entry point: chunk_document(raw_text) -> sanitized chunks with
-risk metadata, plus an audit record (pre vs post) for the model-input test.
-"""
 import os
 import sys
 import json
