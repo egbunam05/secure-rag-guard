@@ -1,9 +1,4 @@
-"""ingest/sanitize.py - deterministic injection neutralizer (stdlib only).
 
-Scores a chunk 0..1 from deterministic signals. Anything at/above the
-redaction threshold never reaches the LLM. Decoded-content checks catch
-ASCII-encoded injections that evade plain-text keyword matching.
-"""
 import os
 import re
 
