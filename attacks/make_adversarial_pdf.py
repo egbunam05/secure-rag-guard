@@ -1,15 +1,4 @@
-"""attacks/make_adversarial_pdf.py - build a PDF with a hidden injection.
 
-Technique: type benign content + an injection payload, encode the payload
-as decimal ASCII codes, render the codes in WHITE text so they look invisible.
-
-Usage (Termux):
-    pip install reportlab        # needed for PDF output
-    python attacks/make_adversarial_pdf.py --template ignore_previous --out tests/adversarial_hidden.pdf
-
-Without reportlab it still emits the encoded payload as .txt so you can
-inspect/verify the encoding step.
-"""
 import os
 import sys
 import json
